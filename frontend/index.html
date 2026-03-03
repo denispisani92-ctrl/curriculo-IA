@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Curriculos com IA</title>
+    <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main class="app-container" role="main">
+        <header role="banner">
+            <h1>Gerador de Curriculos Inteligente</h1>
+            <p>Crie curriculos profissionais com sugestoes de IA</p>
+            <p id="buildInfo" style="opacity:.85;font-size:12px;margin-top:6px;">Build: carregando...</p>
+            <div id="restaurarArea" style="display: none; margin-top: 15px;" role="region" aria-label="Dados salvos">
+                <button type="button" id="restaurarDados" style="background: #28a745; color: white; padding: 8px 15px; border: none; border-radius: 4px; cursor: pointer;">Restaurar dados anteriores</button>
+                <span style="margin-left: 10px; color: white; font-size: 0.9em;">Voce tem dados salvos!</span>
+            </div>
+        </header>
+
+        <nav class="progress-bar" role="navigation" aria-label="Progresso do formulario">
+            <div class="progress" id="progress" role="progressbar" aria-valuenow="1" aria-valuemin="1" aria-valuemax="9"></div>
+            <ol class="steps">
+                <li class="step active" data-step="1">Upload</li>
+                <li class="step" data-step="2">Extracao</li>
+                <li class="step" data-step="3">Vagas</li>
+                <li class="step" data-step="4">Dados</li>
+                <li class="step" data-step="5">Habilidades</li>
+                <li class="step" data-step="6">Preview</li>
+                <li class="step" data-step="7">Edicao</li>
+                <li class="step" data-step="8">Layout</li>
+                <li class="step" data-step="9">Download</li>
+            </ol>
+        </nav>
+
+        <section class="steps-container" role="region" aria-label="Etapas do formulario">
+            <article class="step-content active" id="step1" role="region" aria-labelledby="step1-title">
+                <h2 id="step1-title">Passo 1: Upload de Curriculo ou Comecar do Zero</h2>
+                <div class="form-group">
+                    <label for="curriculoAntigo">Curriculo Antigo (PDF ou Imagem)</label>
+                    <div id="upload-drop-zone" class="drop-zone" role="region" aria-label="Area de upload">
+                        <input type="file" id="curriculoAntigo" accept=".pdf,.jpg,.jpeg,.png" aria-describedby="upload-help">
+                        <p id="upload-help">Arraste e solte o arquivo aqui ou clique para selecionar</p>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="carteiraTrabalho">Carteira de Trabalho (PDF ou Imagem)</label>
+                    <div id="upload-drop-zone-ctps" class="drop-zone" role="region" aria-label="Area de upload da carteira de trabalho">
+                        <input type="file" id="carteiraTrabalho" accept=".pdf,.jpg,.jpeg,.png" aria-describedby="upload-ctps-help">
+                        <p id="upload-ctps-help">Opcional: envie a CTPS para extrair historico automaticamente</p>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <button type="button" id="comecarZero">Comecar do Zero</button>
+                </div>
+            </article>
+
+            <article class="step-content" id="step2" role="region" aria-labelledby="step2-title">
+                <h2 id="step2-title">Passo 2: Extracao Automatica (invisivel)</h2>
+                <p>Estamos extraindo dados automaticamente dos arquivos enviados. Aguarde...</p>
+                <div class="spinner" aria-hidden="true" style="margin-top: 16px;"></div>
+            </article>
+
+            <article class="step-content" id="step3" role="region" aria-labelledby="step3-title">
+                <h2 id="step3-title">Passo 3: Selecao de Vagas Pretendidas</h2>
+                <form role="form" aria-label="Selecao de vagas">
+                    <div class="form-group">
+                        <label for="vagasPretendidas">Digite as vagas pretendidas (separadas por virgula) *</label>
+                        <textarea id="vagasPretendidas" placeholder="Ex: Comprador, Analista de Compras, Supervisor de Logistica" required aria-required="true" aria-describedby="vagas-help"></textarea>
+                        <small id="vagas-help">Digite as vagas que voce deseja, separadas por virgula</small>
+                    </div>
+                    <div class="form-group">
+                        <label for="salario">Faixa Salarial Pretendida *</label>
+                        <select id="salario" required aria-required="true">
+                            <option value="Ate R$ 2.000">Ate R$ 2.000</option>
+                            <option value="R$ 2.000 - R$ 5.000">R$ 2.000 - R$ 5.000</option>
+                            <option value="R$ 5.000 - R$ 10.000">R$ 5.000 - R$ 10.000</option>
+                            <option value="Acima de R$ 10.000">Acima de R$ 10.000</option>
+                        </select>
+                    </div>
+                </form>
+            </article>
+
+            <article class="step-content" id="step4" role="region" aria-labelledby="step4-title">
+                <h2 id="step4-title">Passo 4: Dados Pessoais e Escolaridade</h2>
+                <form id="usuarioForm" role="form" aria-label="Dados pessoais">
+                    <div class="form-group">
+                        <label for="nome">Nome Completo *</label>
+                        <input type="text" id="nome" autocomplete="name" required aria-required="true">
+                        <div class="error-msg" aria-live="polite"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="cidade">Cidade *</label>
+                        <input type="text" id="cidade" autocomplete="address-level2" required aria-required="true">
+                        <div class="error-msg" aria-live="polite"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefone">Telefone *</label>
+                        <input type="tel" id="telefone" autocomplete="tel" required aria-required="true" aria-describedby="telefone-help">
+                        <small id="telefone-help">Formato: (11) 99999-9999</small>
+                        <div class="error-msg" aria-live="polite"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" autocomplete="email">
+                        <label><input type="checkbox" id="semEmail"> Nao tenho email</label>
+                        <div class="error-msg" aria-live="polite"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="escolaridade">Nivel de Escolaridade *</label>
+                        <select id="escolaridade" required aria-required="true">
+                            <option value="Ensino Fundamental">Ensino Fundamental</option>
+                            <option value="Ensino Medio">Ensino Medio</option>
+                            <option value="Ensino Tecnico">Ensino Tecnico</option>
+                            <option value="Ensino Superior">Ensino Superior</option>
+                            <option value="Pos-Graduacao">Pos-Graduacao</option>
+                            <option value="Mestrado">Mestrado</option>
+                            <option value="Doutorado">Doutorado</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="nivelEscolar">Status *</label>
+                        <select id="nivelEscolar" required aria-required="true">
+                            <option value="Incompleto">Incompleto</option>
+                            <option value="Completo">Completo</option>
+                            <option value="Cursando">Cursando</option>
+                        </select>
+                    </div>
+                </form>
+            </article>
+
+            <article class="step-content" id="step5" role="region" aria-labelledby="step5-title">
+                <h2 id="step5-title">Passo 5: Habilidades Sugeridas</h2>
+                <button type="button" id="sugerirSkills">Sugerir Habilidades</button>
+                <div class="form-group">
+                    <label for="habilidades">Habilidades *</label>
+                    <textarea id="habilidades" placeholder="Habilidades sugeridas ou adicione manualmente" required aria-required="true" aria-describedby="habilidades-help"></textarea>
+                    <small id="habilidades-help">Habilidades separadas por virgula</small>
+                </div>
+                <div class="form-group">
+                    <label for="cursosExtras">Cursos ou experiencias nao registradas (opcional)</label>
+                    <textarea id="cursosExtras" placeholder="Ex: Curso de Excel Avancado, experiencia autonoma em vendas"></textarea>
+                    <small>Se deixar em branco, esse campo nao sera adicionado ao curriculo.</small>
+                </div>
+            </article>
+
+            <article class="step-content" id="step6" role="region" aria-labelledby="step6-title">
+                <h2 id="step6-title">Passo 6: Geracao Preliminar do Curriculo</h2>
+                <button type="button" id="gerarPreliminar" aria-describedby="gerar-help">Gerar Curriculo Preliminar</button>
+                <small id="gerar-help">Clique para gerar o curriculo baseado nos dados informados</small>
+                <div id="curriculoPreliminar" role="region" aria-label="Preview do curriculo"></div>
+            </article>
+
+            <article class="step-content" id="step7" role="region" aria-labelledby="step7-title">
+                <h2 id="step7-title">Passo 7: Edicao Manual do Curriculo</h2>
+                <p id="experienciasContador" style="margin-bottom: 12px; font-weight: 600;"></p>
+                <div id="editorCurriculo" role="region" aria-label="Editor de curriculo"></div>
+            </article>
+
+            <article class="step-content" id="step8" role="region" aria-labelledby="step8-title">
+                <h2 id="step8-title">Passo 8: Escolha de Layout</h2>
+                <div id="modelosContainer" role="group" aria-label="Modelos de curriculo"></div>
+            </article>
+
+            <article class="step-content" id="step9" role="region" aria-labelledby="step9-title">
+                <h2 id="step9-title">Passo 9: Download e Compartilhar</h2>
+                <div class="actions" role="group" aria-label="Acoes finais">
+                    <button id="baixarPdf">Baixar PDF</button>
+                    <button id="enviarWhatsapp">Enviar por WhatsApp</button>
+                    <button id="copiarTexto">Copiar Texto</button>
+                </div>
+            </article>
+        </section>
+
+        <nav class="navigation" role="navigation" aria-label="Navegacao do formulario">
+            <button type="button" id="prevBtn" disabled aria-label="Voltar para passo anterior">Voltar</button>
+            <button type="button" id="nextBtn" aria-label="Avancar para proximo passo">Proximo</button>
+        </nav>
+    </main>
+
+    <div id="loader" role="status" aria-live="polite" aria-label="Carregando" style="display: none;">
+        <div class="loader-overlay">
+            <div class="spinner"></div>
+            <p>Processando...</p>
+        </div>
+    </div>
+
+    <div id="toast-container" aria-live="polite" aria-atomic="true"></div>
+    <script type="module" src="/static/js/main.js?v=20260302-01"></script>
+</body>
+</html>

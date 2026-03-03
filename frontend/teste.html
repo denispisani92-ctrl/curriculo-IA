@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Teste de Módulos</title>
+</head>
+<body>
+    <h1>Teste de Módulos ES6</h1>
+    <div id="resultado"></div>
+    <script type="module">
+        import { AppState } from './js/state.js';
+        import { ApiService } from './js/api.js';
+        import { UIUtils } from './js/ui.js';
+        
+        console.log('Módulos carregados com sucesso!');
+        console.log('AppState:', AppState);
+        console.log('ApiService:', ApiService);
+        console.log('UIUtils:', UIUtils);
+        
+        document.getElementById('resultado').innerHTML = `
+            <p>✓ AppState carregado</p>
+            <p>✓ ApiService carregado</p>
+            <p>✓ UIUtils carregado</p>
+            <p>Testando ApiService.fetchModelos()...</p>
+        `;
+        
+        ApiService.fetchModelos().then(modelos => {
+            document.getElementById('resultado').innerHTML += `<p>✓ Modelos carregados: ${modelos.length} modelos</p>`;
+            console.log('Modelos:', modelos);
+        }).catch(error => {
+            document.getElementById('resultado').innerHTML += `<p>✗ Erro: ${error.message}</p>`;
+            console.error('Erro:', error);
+        });
+    </script>
+</body>
+</html>

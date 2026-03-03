@@ -1,0 +1,17 @@
+{
+  "usuario": {
+    "nome": "Denis Pulquerio Alves Pisani",
+    "cidade": "Sao Paulo SP",
+    "telefone": "11952369299",
+    "email": "denispisani92@gmail.com",
+    "escolaridade": "Ensino Superior",
+    "nivelEscolar": "Cursando",
+    "vagas": ["Comprador"],
+    "habilidades": ["Compras","Negociacao com Fornecedores","Analise de Custos"],
+    "cursosExtras": "Exceto, Estetica automatica, Montagem e manutencao de computadores",
+    "experiencias": [
+      {"cargo":"Supervisor em logistica","empresa":"P.G.MOVEIS LTDA","periodo":"12/06/2024 - 28/02/2025","descricao":"Atuacao no planejamento logistico"}
+    ]
+  },
+  "modelo_id": 5
+}

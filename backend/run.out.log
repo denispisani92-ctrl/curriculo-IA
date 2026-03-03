@@ -1,0 +1,5918 @@
+INFO:     127.0.0.1:53574 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53577 - "POST /preview_modelo HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53582 - "GET /health HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "GET /health HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "GET /modelos HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "GET / HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "GET /health HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "GET /modelos HTTP/1.1" 200 OK
+
+-----
+
+WeasyPrint could not import some external libraries. Please carefully follow the installation steps before reporting an issue:
+https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#installation
+https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#troubleshooting 
+
+-----
+
+WeasyPrint indisponivel, usando fallback ReportLab: cannot load library 'gobject-2.0-0': error 0x7e.  Additionally, ctypes.util.find_library() did not manage to locate a library called 'gobject-2.0-0'
+PDF fallback gerado com sucesso: C:\Users\apnan\OneDrive\Desktop\Geração IA\curriculo_ia\backend\gerados\Marcelo_Henrique_do_Nascimento_1772460805106.pdf
+INFO:     201.93.84.194:0 - "POST /gerar_pdf HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "GET / HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "GET /js/main.js?v=20260224-03 HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "GET /style.css HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "GET /js/api.js?v=20260224-03 HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "GET /js/editor.js?v=20260224-03 HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "GET /js/state.js?v=20260224-03 HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "GET /js/ui.js?v=20260224-03 HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "GET /js/pdf.js?v=20260224-03 HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "GET /js/steps.js?v=20260224-03 HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "GET /js/upload.js?v=20260224-03 HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "GET /js/api.js HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "GET /js/ui.js HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "GET /health HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "GET /favicon.svg HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "GET /modelos HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 422 Unprocessable Content
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 422 Unprocessable Content
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 422 Unprocessable Content
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 422 Unprocessable Content
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 422 Unprocessable Content
+Request recebido: usuario=Usuario(nome='ana paula pisani', cidade='são paulo', telefone='11 997934407', email='ana@adespoint.com.br', escolaridade=<Escolaridade.superior: 'Ensino Superior'>, nivel_escolar=<NivelEscolar.cursando: 'Cursando'>, vagas=['Compras'], salario=<FaixaSalarial.de_2000_a_5000: 'R$ 2.000 - R$ 5.000'>, habilidades=['Compras', 'negociação com Fornecedores', 'Planejamento', 'análise de Custos'], cursos_extras=None, experiencias=[], atividade_informal=False, descricao_informal=None, curriculo_antigo=None, carteira_trabalho=None) modelo_id=1
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (3423 chars): Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+Dados Pessoais
+Nome civil
+ANA PAULA NASCIMENTO PISANI
+CPF Data de nascimento
+390.558.008-05 25/03/1992
+Contratos de trabalho
+04/01/2021 - 30/09/2023
+Data da projeção do aviso prévio indenizado
+06/10/2023
+Empregador
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ RAIZ: 00.020.640
+Estabelecimento
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ: 00.020.640/0001-63
+RUA ITAQUERI 213 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+SUPERVISORA DE VENDAS 5201-10
+Função CBO Função
+SUPERVISOR DE VENDAS COMERCIAL 5201-10
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 6.789,61 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+ANOTAÇÕES
+30/09/2023 - Rescisão Contratual
+01/11/2022 - Férias 01/11/
+Texto extraÃ­do do PDF (3176 chars): Texto extra\xc3\xaddo do PDF (3176 chars): DENIS PULQUERIO ALVES PISANI
+S\xe3oPaulo\u2013SP|Casado|Telefone:(11)95236-9299|CNHA/D
+E-mail:denispisani92@gmail.com
+OBJETIVOPROFISSIONAL:Comprador|AnalistadeCompras|Suprimentos|Planejamento
+deMateriais
+Profissionalcomtrajet\xf3rias\xf3lidaemcomprasoperacionais,controledeestoque,
+log\xedsticaesupervis\xe3odeequipes,comforteatua\xe7\xe3oemorganiza\xe7\xe3odeprocessos,an\xe1lise
+decustos,negocia\xe7\xe3ocomfornecedoreseestrutura\xe7\xe3oderotinasadministrativase
+operacionais.Perfilanal\xedtico,orientadoaresultadosemelhoriacont\xednua.
+FORMA\xc7\xc3O
+SuperiorGest\xe3oEmpresarial\u2014FatecTatuap\xe9(Cursando)
+COMPET\xcaNCIAST\xc9CNICAS
+\u221a CompraseSuprimentos
+\u221a Negocia\xe7\xe3ocomFornecedores
+\u221a MapasComparativoseCota\xe7\xf5es
+\u221a ControledeEstoqueeInvent\xe1rios
+\u221a PlanejamentodeMateriais
+\u221a An\xe1lisedeCustoseOr\xe7amentos
+\u221a Follow-updePedidos
+\u221a Log\xedsticaIntegrada
+\u221a Estrutura\xe7\xe3odeProcessos
+\u221a Lideran\xe7aOperacional
+INFORM\xc1TICAESISTEMAS
+\u221a PacoteOffice
+\u221a ExcelIntermedi\xe1rio:PROCV,PROCH,TabelasDin\xe2micas,MacroseAutoma\xe7\xf5es.
+\u221a PipeDrive|Bitrix|Promob|SistemasdeGest\xe3oERP|Siscompras|Omie
+EXPERI\xcaNCI
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+
+-----
+
+WeasyPrint could not import some external libraries. Please carefully follow the installation steps before reporting an issue:
+https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#installation
+https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#troubleshooting 
+
+-----
+
+WeasyPrint indisponivel, usando fallback ReportLab: cannot load library 'gobject-2.0-0': error 0x7e.  Additionally, ctypes.util.find_library() did not manage to locate a library called 'gobject-2.0-0'
+PDF fallback gerado com sucesso: C:\Users\apnan\OneDrive\Desktop\Geração IA\curriculo_ia\backend\gerados\Ana_Paula_Pisani.pdf
+INFO:     201.93.84.194:0 - "POST /gerar_curriculo HTTP/1.1" 200 OK
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (3423 chars): Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+Dados Pessoais
+Nome civil
+ANA PAULA NASCIMENTO PISANI
+CPF Data de nascimento
+390.558.008-05 25/03/1992
+Contratos de trabalho
+04/01/2021 - 30/09/2023
+Data da projeção do aviso prévio indenizado
+06/10/2023
+Empregador
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ RAIZ: 00.020.640
+Estabelecimento
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ: 00.020.640/0001-63
+RUA ITAQUERI 213 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+SUPERVISORA DE VENDAS 5201-10
+Função CBO Função
+SUPERVISOR DE VENDAS COMERCIAL 5201-10
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 6.789,61 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+ANOTAÇÕES
+30/09/2023 - Rescisão Contratual
+01/11/2022 - Férias 01/11/
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (3423 chars): Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+Dados Pessoais
+Nome civil
+ANA PAULA NASCIMENTO PISANI
+CPF Data de nascimento
+390.558.008-05 25/03/1992
+Contratos de trabalho
+04/01/2021 - 30/09/2023
+Data da projeção do aviso prévio indenizado
+06/10/2023
+Empregador
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ RAIZ: 00.020.640
+Estabelecimento
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ: 00.020.640/0001-63
+RUA ITAQUERI 213 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+SUPERVISORA DE VENDAS 5201-10
+Função CBO Função
+SUPERVISOR DE VENDAS COMERCIAL 5201-10
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 6.789,61 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+ANOTAÇÕES
+30/09/2023 - Rescisão Contratual
+01/11/2022 - Férias 01/11/
+Texto extraÃ­do do PDF (3423 chars): Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+Dados Pessoais
+Nome civil
+ANA PAULA NASCIMENTO PISANI
+CPF Data de nascimento
+390.558.008-05 25/03/1992
+Contratos de trabalho
+04/01/2021 - 30/09/2023
+Data da projeção do aviso prévio indenizado
+06/10/2023
+Empregador
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ RAIZ: 00.020.640
+Estabelecimento
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ: 00.020.640/0001-63
+RUA ITAQUERI 213 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+SUPERVISORA DE VENDAS 5201-10
+Função CBO Função
+SUPERVISOR DE VENDAS COMERCIAL 5201-10
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 6.789,61 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+ANOTAÇÕES
+30/09/2023 - Rescisão Contratual
+01/11/2022 - Férias 01/11/
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (3176 chars): Texto extra\xc3\xaddo do PDF (3176 chars): DENIS PULQUERIO ALVES PISANI
+S\xe3oPaulo\u2013SP|Casado|Telefone:(11)95236-9299|CNHA/D
+E-mail:denispisani92@gmail.com
+OBJETIVOPROFISSIONAL:Comprador|AnalistadeCompras|Suprimentos|Planejamento
+deMateriais
+Profissionalcomtrajet\xf3rias\xf3lidaemcomprasoperacionais,controledeestoque,
+log\xedsticaesupervis\xe3odeequipes,comforteatua\xe7\xe3oemorganiza\xe7\xe3odeprocessos,an\xe1lise
+decustos,negocia\xe7\xe3ocomfornecedoreseestrutura\xe7\xe3oderotinasadministrativase
+operacionais.Perfilanal\xedtico,orientadoaresultadosemelhoriacont\xednua.
+FORMA\xc7\xc3O
+SuperiorGest\xe3oEmpresarial\u2014FatecTatuap\xe9(Cursando)
+COMPET\xcaNCIAST\xc9CNICAS
+\u221a CompraseSuprimentos
+\u221a Negocia\xe7\xe3ocomFornecedores
+\u221a MapasComparativoseCota\xe7\xf5es
+\u221a ControledeEstoqueeInvent\xe1rios
+\u221a PlanejamentodeMateriais
+\u221a An\xe1lisedeCustoseOr\xe7amentos
+\u221a Follow-updePedidos
+\u221a Log\xedsticaIntegrada
+\u221a Estrutura\xe7\xe3odeProcessos
+\u221a Lideran\xe7aOperacional
+INFORM\xc1TICAESISTEMAS
+\u221a PacoteOffice
+\u221a ExcelIntermedi\xe1rio:PROCV,PROCH,TabelasDin\xe2micas,MacroseAutoma\xe7\xf5es.
+\u221a PipeDrive|Bitrix|Promob|SistemasdeGest\xe3oERP|Siscompras|Omie
+EXPERI\xcaNCI
+Texto extraÃ­do do PDF (3423 chars): Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+Dados Pessoais
+Nome civil
+ANA PAULA NASCIMENTO PISANI
+CPF Data de nascimento
+390.558.008-05 25/03/1992
+Contratos de trabalho
+04/01/2021 - 30/09/2023
+Data da projeção do aviso prévio indenizado
+06/10/2023
+Empregador
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ RAIZ: 00.020.640
+Estabelecimento
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ: 00.020.640/0001-63
+RUA ITAQUERI 213 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+SUPERVISORA DE VENDAS 5201-10
+Função CBO Função
+SUPERVISOR DE VENDAS COMERCIAL 5201-10
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 6.789,61 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+ANOTAÇÕES
+30/09/2023 - Rescisão Contratual
+01/11/2022 - Férias 01/11/
+Texto extraÃ­do do PDF (3423 chars): Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+Dados Pessoais
+Nome civil
+ANA PAULA NASCIMENTO PISANI
+CPF Data de nascimento
+390.558.008-05 25/03/1992
+Contratos de trabalho
+04/01/2021 - 30/09/2023
+Data da projeção do aviso prévio indenizado
+06/10/2023
+Empregador
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ RAIZ: 00.020.640
+Estabelecimento
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ: 00.020.640/0001-63
+RUA ITAQUERI 213 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+SUPERVISORA DE VENDAS 5201-10
+Função CBO Função
+SUPERVISOR DE VENDAS COMERCIAL 5201-10
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 6.789,61 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+ANOTAÇÕES
+30/09/2023 - Rescisão Contratual
+01/11/2022 - Férias 01/11/
+Texto extraÃ­do do PDF (3176 chars): Texto extra\xc3\xaddo do PDF (3176 chars): DENIS PULQUERIO ALVES PISANI
+S\xe3oPaulo\u2013SP|Casado|Telefone:(11)95236-9299|CNHA/D
+E-mail:denispisani92@gmail.com
+OBJETIVOPROFISSIONAL:Comprador|AnalistadeCompras|Suprimentos|Planejamento
+deMateriais
+Profissionalcomtrajet\xf3rias\xf3lidaemcomprasoperacionais,controledeestoque,
+log\xedsticaesupervis\xe3odeequipes,comforteatua\xe7\xe3oemorganiza\xe7\xe3odeprocessos,an\xe1lise
+decustos,negocia\xe7\xe3ocomfornecedoreseestrutura\xe7\xe3oderotinasadministrativase
+operacionais.Perfilanal\xedtico,orientadoaresultadosemelhoriacont\xednua.
+FORMA\xc7\xc3O
+SuperiorGest\xe3oEmpresarial\u2014FatecTatuap\xe9(Cursando)
+COMPET\xcaNCIAST\xc9CNICAS
+\u221a CompraseSuprimentos
+\u221a Negocia\xe7\xe3ocomFornecedores
+\u221a MapasComparativoseCota\xe7\xf5es
+\u221a ControledeEstoqueeInvent\xe1rios
+\u221a PlanejamentodeMateriais
+\u221a An\xe1lisedeCustoseOr\xe7amentos
+\u221a Follow-updePedidos
+\u221a Log\xedsticaIntegrada
+\u221a Estrutura\xe7\xe3odeProcessos
+\u221a Lideran\xe7aOperacional
+INFORM\xc1TICAESISTEMAS
+\u221a PacoteOffice
+\u221a ExcelIntermedi\xe1rio:PROCV,PROCH,TabelasDin\xe2micas,MacroseAutoma\xe7\xf5es.
+\u221a PipeDrive|Bitrix|Promob|SistemasdeGest\xe3oERP|Siscompras|Omie
+EXPERI\xcaNCI
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (3176 chars): Texto extra\xc3\xaddo do PDF (3176 chars): DENIS PULQUERIO ALVES PISANI
+S\xe3oPaulo\u2013SP|Casado|Telefone:(11)95236-9299|CNHA/D
+E-mail:denispisani92@gmail.com
+OBJETIVOPROFISSIONAL:Comprador|AnalistadeCompras|Suprimentos|Planejamento
+deMateriais
+Profissionalcomtrajet\xf3rias\xf3lidaemcomprasoperacionais,controledeestoque,
+log\xedsticaesupervis\xe3odeequipes,comforteatua\xe7\xe3oemorganiza\xe7\xe3odeprocessos,an\xe1lise
+decustos,negocia\xe7\xe3ocomfornecedoreseestrutura\xe7\xe3oderotinasadministrativase
+operacionais.Perfilanal\xedtico,orientadoaresultadosemelhoriacont\xednua.
+FORMA\xc7\xc3O
+SuperiorGest\xe3oEmpresarial\u2014FatecTatuap\xe9(Cursando)
+COMPET\xcaNCIAST\xc9CNICAS
+\u221a CompraseSuprimentos
+\u221a Negocia\xe7\xe3ocomFornecedores
+\u221a MapasComparativoseCota\xe7\xf5es
+\u221a ControledeEstoqueeInvent\xe1rios
+\u221a PlanejamentodeMateriais
+\u221a An\xe1lisedeCustoseOr\xe7amentos
+\u221a Follow-updePedidos
+\u221a Log\xedsticaIntegrada
+\u221a Estrutura\xe7\xe3odeProcessos
+\u221a Lideran\xe7aOperacional
+INFORM\xc1TICAESISTEMAS
+\u221a PacoteOffice
+\u221a ExcelIntermedi\xe1rio:PROCV,PROCH,TabelasDin\xe2micas,MacroseAutoma\xe7\xf5es.
+\u221a PipeDrive|Bitrix|Promob|SistemasdeGest\xe3oERP|Siscompras|Omie
+EXPERI\xcaNCI
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (3176 chars): Texto extra\xc3\xaddo do PDF (3176 chars): DENIS PULQUERIO ALVES PISANI
+S\xe3oPaulo\u2013SP|Casado|Telefone:(11)95236-9299|CNHA/D
+E-mail:denispisani92@gmail.com
+OBJETIVOPROFISSIONAL:Comprador|AnalistadeCompras|Suprimentos|Planejamento
+deMateriais
+Profissionalcomtrajet\xf3rias\xf3lidaemcomprasoperacionais,controledeestoque,
+log\xedsticaesupervis\xe3odeequipes,comforteatua\xe7\xe3oemorganiza\xe7\xe3odeprocessos,an\xe1lise
+decustos,negocia\xe7\xe3ocomfornecedoreseestrutura\xe7\xe3oderotinasadministrativase
+operacionais.Perfilanal\xedtico,orientadoaresultadosemelhoriacont\xednua.
+FORMA\xc7\xc3O
+SuperiorGest\xe3oEmpresarial\u2014FatecTatuap\xe9(Cursando)
+COMPET\xcaNCIAST\xc9CNICAS
+\u221a CompraseSuprimentos
+\u221a Negocia\xe7\xe3ocomFornecedores
+\u221a MapasComparativoseCota\xe7\xf5es
+\u221a ControledeEstoqueeInvent\xe1rios
+\u221a PlanejamentodeMateriais
+\u221a An\xe1lisedeCustoseOr\xe7amentos
+\u221a Follow-updePedidos
+\u221a Log\xedsticaIntegrada
+\u221a Estrutura\xe7\xe3odeProcessos
+\u221a Lideran\xe7aOperacional
+INFORM\xc1TICAESISTEMAS
+\u221a PacoteOffice
+\u221a ExcelIntermedi\xe1rio:PROCV,PROCH,TabelasDin\xe2micas,MacroseAutoma\xe7\xf5es.
+\u221a PipeDrive|Bitrix|Promob|SistemasdeGest\xe3oERP|Siscompras|Omie
+EXPERI\xcaNCI
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (3176 chars): Texto extra\xc3\xaddo do PDF (3176 chars): DENIS PULQUERIO ALVES PISANI
+S\xe3oPaulo\u2013SP|Casado|Telefone:(11)95236-9299|CNHA/D
+E-mail:denispisani92@gmail.com
+OBJETIVOPROFISSIONAL:Comprador|AnalistadeCompras|Suprimentos|Planejamento
+deMateriais
+Profissionalcomtrajet\xf3rias\xf3lidaemcomprasoperacionais,controledeestoque,
+log\xedsticaesupervis\xe3odeequipes,comforteatua\xe7\xe3oemorganiza\xe7\xe3odeprocessos,an\xe1lise
+decustos,negocia\xe7\xe3ocomfornecedoreseestrutura\xe7\xe3oderotinasadministrativase
+operacionais.Perfilanal\xedtico,orientadoaresultadosemelhoriacont\xednua.
+FORMA\xc7\xc3O
+SuperiorGest\xe3oEmpresarial\u2014FatecTatuap\xe9(Cursando)
+COMPET\xcaNCIAST\xc9CNICAS
+\u221a CompraseSuprimentos
+\u221a Negocia\xe7\xe3ocomFornecedores
+\u221a MapasComparativoseCota\xe7\xf5es
+\u221a ControledeEstoqueeInvent\xe1rios
+\u221a PlanejamentodeMateriais
+\u221a An\xe1lisedeCustoseOr\xe7amentos
+\u221a Follow-updePedidos
+\u221a Log\xedsticaIntegrada
+\u221a Estrutura\xe7\xe3odeProcessos
+\u221a Lideran\xe7aOperacional
+INFORM\xc1TICAESISTEMAS
+\u221a PacoteOffice
+\u221a ExcelIntermedi\xe1rio:PROCV,PROCH,TabelasDin\xe2micas,MacroseAutoma\xe7\xf5es.
+\u221a PipeDrive|Bitrix|Promob|SistemasdeGest\xe3oERP|Siscompras|Omie
+EXPERI\xcaNCI
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 200 OK
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (3423 chars): Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+Dados Pessoais
+Nome civil
+ANA PAULA NASCIMENTO PISANI
+CPF Data de nascimento
+390.558.008-05 25/03/1992
+Contratos de trabalho
+04/01/2021 - 30/09/2023
+Data da projeção do aviso prévio indenizado
+06/10/2023
+Empregador
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ RAIZ: 00.020.640
+Estabelecimento
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ: 00.020.640/0001-63
+RUA ITAQUERI 213 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+SUPERVISORA DE VENDAS 5201-10
+Função CBO Função
+SUPERVISOR DE VENDAS COMERCIAL 5201-10
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 6.789,61 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+ANOTAÇÕES
+30/09/2023 - Rescisão Contratual
+01/11/2022 - Férias 01/11/
+Texto extraÃ­do do PDF (3176 chars): Texto extra\xc3\xaddo do PDF (3176 chars): DENIS PULQUERIO ALVES PISANI
+S\xe3oPaulo\u2013SP|Casado|Telefone:(11)95236-9299|CNHA/D
+E-mail:denispisani92@gmail.com
+OBJETIVOPROFISSIONAL:Comprador|AnalistadeCompras|Suprimentos|Planejamento
+deMateriais
+Profissionalcomtrajet\xf3rias\xf3lidaemcomprasoperacionais,controledeestoque,
+log\xedsticaesupervis\xe3odeequipes,comforteatua\xe7\xe3oemorganiza\xe7\xe3odeprocessos,an\xe1lise
+decustos,negocia\xe7\xe3ocomfornecedoreseestrutura\xe7\xe3oderotinasadministrativase
+operacionais.Perfilanal\xedtico,orientadoaresultadosemelhoriacont\xednua.
+FORMA\xc7\xc3O
+SuperiorGest\xe3oEmpresarial\u2014FatecTatuap\xe9(Cursando)
+COMPET\xcaNCIAST\xc9CNICAS
+\u221a CompraseSuprimentos
+\u221a Negocia\xe7\xe3ocomFornecedores
+\u221a MapasComparativoseCota\xe7\xf5es
+\u221a ControledeEstoqueeInvent\xe1rios
+\u221a PlanejamentodeMateriais
+\u221a An\xe1lisedeCustoseOr\xe7amentos
+\u221a Follow-updePedidos
+\u221a Log\xedsticaIntegrada
+\u221a Estrutura\xe7\xe3odeProcessos
+\u221a Lideran\xe7aOperacional
+INFORM\xc1TICAESISTEMAS
+\u221a PacoteOffice
+\u221a ExcelIntermedi\xe1rio:PROCV,PROCH,TabelasDin\xe2micas,MacroseAutoma\xe7\xf5es.
+\u221a PipeDrive|Bitrix|Promob|SistemasdeGest\xe3oERP|Siscompras|Omie
+EXPERI\xcaNCI
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 200 OK
+
+-----
+
+WeasyPrint could not import some external libraries. Please carefully follow the installation steps before reporting an issue:
+https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#installation
+https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#troubleshooting 
+
+-----
+
+WeasyPrint indisponivel, usando fallback ReportLab: cannot load library 'gobject-2.0-0': error 0x7e.  Additionally, ctypes.util.find_library() did not manage to locate a library called 'gobject-2.0-0'
+PDF fallback gerado com sucesso: C:\Users\apnan\OneDrive\Desktop\Geração IA\curriculo_ia\backend\gerados\ana_paula_pisani_1772461567434.pdf
+INFO:     201.93.84.194:0 - "POST /gerar_pdf HTTP/1.1" 200 OK
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (3423 chars): Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+Dados Pessoais
+Nome civil
+ANA PAULA NASCIMENTO PISANI
+CPF Data de nascimento
+390.558.008-05 25/03/1992
+Contratos de trabalho
+04/01/2021 - 30/09/2023
+Data da projeção do aviso prévio indenizado
+06/10/2023
+Empregador
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ RAIZ: 00.020.640
+Estabelecimento
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ: 00.020.640/0001-63
+RUA ITAQUERI 213 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+SUPERVISORA DE VENDAS 5201-10
+Função CBO Função
+SUPERVISOR DE VENDAS COMERCIAL 5201-10
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 6.789,61 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+ANOTAÇÕES
+30/09/2023 - Rescisão Contratual
+01/11/2022 - Férias 01/11/
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (3423 chars): Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+Dados Pessoais
+Nome civil
+ANA PAULA NASCIMENTO PISANI
+CPF Data de nascimento
+390.558.008-05 25/03/1992
+Contratos de trabalho
+04/01/2021 - 30/09/2023
+Data da projeção do aviso prévio indenizado
+06/10/2023
+Empregador
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ RAIZ: 00.020.640
+Estabelecimento
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ: 00.020.640/0001-63
+RUA ITAQUERI 213 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+SUPERVISORA DE VENDAS 5201-10
+Função CBO Função
+SUPERVISOR DE VENDAS COMERCIAL 5201-10
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 6.789,61 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+ANOTAÇÕES
+30/09/2023 - Rescisão Contratual
+01/11/2022 - Férias 01/11/
+Texto extraÃ­do do PDF (3423 chars): Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+Dados Pessoais
+Nome civil
+ANA PAULA NASCIMENTO PISANI
+CPF Data de nascimento
+390.558.008-05 25/03/1992
+Contratos de trabalho
+04/01/2021 - 30/09/2023
+Data da projeção do aviso prévio indenizado
+06/10/2023
+Empregador
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ RAIZ: 00.020.640
+Estabelecimento
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ: 00.020.640/0001-63
+RUA ITAQUERI 213 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+SUPERVISORA DE VENDAS 5201-10
+Função CBO Função
+SUPERVISOR DE VENDAS COMERCIAL 5201-10
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 6.789,61 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+ANOTAÇÕES
+30/09/2023 - Rescisão Contratual
+01/11/2022 - Férias 01/11/
+Texto extraÃ­do do PDF (3176 chars): Texto extra\xc3\xaddo do PDF (3176 chars): DENIS PULQUERIO ALVES PISANI
+S\xe3oPaulo\u2013SP|Casado|Telefone:(11)95236-9299|CNHA/D
+E-mail:denispisani92@gmail.com
+OBJETIVOPROFISSIONAL:Comprador|AnalistadeCompras|Suprimentos|Planejamento
+deMateriais
+Profissionalcomtrajet\xf3rias\xf3lidaemcomprasoperacionais,controledeestoque,
+log\xedsticaesupervis\xe3odeequipes,comforteatua\xe7\xe3oemorganiza\xe7\xe3odeprocessos,an\xe1lise
+decustos,negocia\xe7\xe3ocomfornecedoreseestrutura\xe7\xe3oderotinasadministrativase
+operacionais.Perfilanal\xedtico,orientadoaresultadosemelhoriacont\xednua.
+FORMA\xc7\xc3O
+SuperiorGest\xe3oEmpresarial\u2014FatecTatuap\xe9(Cursando)
+COMPET\xcaNCIAST\xc9CNICAS
+\u221a CompraseSuprimentos
+\u221a Negocia\xe7\xe3ocomFornecedores
+\u221a MapasComparativoseCota\xe7\xf5es
+\u221a ControledeEstoqueeInvent\xe1rios
+\u221a PlanejamentodeMateriais
+\u221a An\xe1lisedeCustoseOr\xe7amentos
+\u221a Follow-updePedidos
+\u221a Log\xedsticaIntegrada
+\u221a Estrutura\xe7\xe3odeProcessos
+\u221a Lideran\xe7aOperacional
+INFORM\xc1TICAESISTEMAS
+\u221a PacoteOffice
+\u221a ExcelIntermedi\xe1rio:PROCV,PROCH,TabelasDin\xe2micas,MacroseAutoma\xe7\xf5es.
+\u221a PipeDrive|Bitrix|Promob|SistemasdeGest\xe3oERP|Siscompras|Omie
+EXPERI\xcaNCI
+Texto extraÃ­do do PDF (3423 chars): Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+Dados Pessoais
+Nome civil
+ANA PAULA NASCIMENTO PISANI
+CPF Data de nascimento
+390.558.008-05 25/03/1992
+Contratos de trabalho
+04/01/2021 - 30/09/2023
+Data da projeção do aviso prévio indenizado
+06/10/2023
+Empregador
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ RAIZ: 00.020.640
+Estabelecimento
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ: 00.020.640/0001-63
+RUA ITAQUERI 213 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+SUPERVISORA DE VENDAS 5201-10
+Função CBO Função
+SUPERVISOR DE VENDAS COMERCIAL 5201-10
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 6.789,61 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+ANOTAÇÕES
+30/09/2023 - Rescisão Contratual
+01/11/2022 - Férias 01/11/
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (3423 chars): Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+Dados Pessoais
+Nome civil
+ANA PAULA NASCIMENTO PISANI
+CPF Data de nascimento
+390.558.008-05 25/03/1992
+Contratos de trabalho
+04/01/2021 - 30/09/2023
+Data da projeção do aviso prévio indenizado
+06/10/2023
+Empregador
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ RAIZ: 00.020.640
+Estabelecimento
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ: 00.020.640/0001-63
+RUA ITAQUERI 213 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+SUPERVISORA DE VENDAS 5201-10
+Função CBO Função
+SUPERVISOR DE VENDAS COMERCIAL 5201-10
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 6.789,61 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+ANOTAÇÕES
+30/09/2023 - Rescisão Contratual
+01/11/2022 - Férias 01/11/
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (3176 chars): Texto extra\xc3\xaddo do PDF (3176 chars): DENIS PULQUERIO ALVES PISANI
+S\xe3oPaulo\u2013SP|Casado|Telefone:(11)95236-9299|CNHA/D
+E-mail:denispisani92@gmail.com
+OBJETIVOPROFISSIONAL:Comprador|AnalistadeCompras|Suprimentos|Planejamento
+deMateriais
+Profissionalcomtrajet\xf3rias\xf3lidaemcomprasoperacionais,controledeestoque,
+log\xedsticaesupervis\xe3odeequipes,comforteatua\xe7\xe3oemorganiza\xe7\xe3odeprocessos,an\xe1lise
+decustos,negocia\xe7\xe3ocomfornecedoreseestrutura\xe7\xe3oderotinasadministrativase
+operacionais.Perfilanal\xedtico,orientadoaresultadosemelhoriacont\xednua.
+FORMA\xc7\xc3O
+SuperiorGest\xe3oEmpresarial\u2014FatecTatuap\xe9(Cursando)
+COMPET\xcaNCIAST\xc9CNICAS
+\u221a CompraseSuprimentos
+\u221a Negocia\xe7\xe3ocomFornecedores
+\u221a MapasComparativoseCota\xe7\xf5es
+\u221a ControledeEstoqueeInvent\xe1rios
+\u221a PlanejamentodeMateriais
+\u221a An\xe1lisedeCustoseOr\xe7amentos
+\u221a Follow-updePedidos
+\u221a Log\xedsticaIntegrada
+\u221a Estrutura\xe7\xe3odeProcessos
+\u221a Lideran\xe7aOperacional
+INFORM\xc1TICAESISTEMAS
+\u221a PacoteOffice
+\u221a ExcelIntermedi\xe1rio:PROCV,PROCH,TabelasDin\xe2micas,MacroseAutoma\xe7\xf5es.
+\u221a PipeDrive|Bitrix|Promob|SistemasdeGest\xe3oERP|Siscompras|Omie
+EXPERI\xcaNCI
+Texto extraÃ­do do PDF (3176 chars): Texto extra\xc3\xaddo do PDF (3176 chars): DENIS PULQUERIO ALVES PISANI
+S\xe3oPaulo\u2013SP|Casado|Telefone:(11)95236-9299|CNHA/D
+E-mail:denispisani92@gmail.com
+OBJETIVOPROFISSIONAL:Comprador|AnalistadeCompras|Suprimentos|Planejamento
+deMateriais
+Profissionalcomtrajet\xf3rias\xf3lidaemcomprasoperacionais,controledeestoque,
+log\xedsticaesupervis\xe3odeequipes,comforteatua\xe7\xe3oemorganiza\xe7\xe3odeprocessos,an\xe1lise
+decustos,negocia\xe7\xe3ocomfornecedoreseestrutura\xe7\xe3oderotinasadministrativase
+operacionais.Perfilanal\xedtico,orientadoaresultadosemelhoriacont\xednua.
+FORMA\xc7\xc3O
+SuperiorGest\xe3oEmpresarial\u2014FatecTatuap\xe9(Cursando)
+COMPET\xcaNCIAST\xc9CNICAS
+\u221a CompraseSuprimentos
+\u221a Negocia\xe7\xe3ocomFornecedores
+\u221a MapasComparativoseCota\xe7\xf5es
+\u221a ControledeEstoqueeInvent\xe1rios
+\u221a PlanejamentodeMateriais
+\u221a An\xe1lisedeCustoseOr\xe7amentos
+\u221a Follow-updePedidos
+\u221a Log\xedsticaIntegrada
+\u221a Estrutura\xe7\xe3odeProcessos
+\u221a Lideran\xe7aOperacional
+INFORM\xc1TICAESISTEMAS
+\u221a PacoteOffice
+\u221a ExcelIntermedi\xe1rio:PROCV,PROCH,TabelasDin\xe2micas,MacroseAutoma\xe7\xf5es.
+\u221a PipeDrive|Bitrix|Promob|SistemasdeGest\xe3oERP|Siscompras|Omie
+EXPERI\xcaNCI
+Texto extraÃ­do do PDF (3176 chars): Texto extra\xc3\xaddo do PDF (3176 chars): DENIS PULQUERIO ALVES PISANI
+S\xe3oPaulo\u2013SP|Casado|Telefone:(11)95236-9299|CNHA/D
+E-mail:denispisani92@gmail.com
+OBJETIVOPROFISSIONAL:Comprador|AnalistadeCompras|Suprimentos|Planejamento
+deMateriais
+Profissionalcomtrajet\xf3rias\xf3lidaemcomprasoperacionais,controledeestoque,
+log\xedsticaesupervis\xe3odeequipes,comforteatua\xe7\xe3oemorganiza\xe7\xe3odeprocessos,an\xe1lise
+decustos,negocia\xe7\xe3ocomfornecedoreseestrutura\xe7\xe3oderotinasadministrativase
+operacionais.Perfilanal\xedtico,orientadoaresultadosemelhoriacont\xednua.
+FORMA\xc7\xc3O
+SuperiorGest\xe3oEmpresarial\u2014FatecTatuap\xe9(Cursando)
+COMPET\xcaNCIAST\xc9CNICAS
+\u221a CompraseSuprimentos
+\u221a Negocia\xe7\xe3ocomFornecedores
+\u221a MapasComparativoseCota\xe7\xf5es
+\u221a ControledeEstoqueeInvent\xe1rios
+\u221a PlanejamentodeMateriais
+\u221a An\xe1lisedeCustoseOr\xe7amentos
+\u221a Follow-updePedidos
+\u221a Log\xedsticaIntegrada
+\u221a Estrutura\xe7\xe3odeProcessos
+\u221a Lideran\xe7aOperacional
+INFORM\xc1TICAESISTEMAS
+\u221a PacoteOffice
+\u221a ExcelIntermedi\xe1rio:PROCV,PROCH,TabelasDin\xe2micas,MacroseAutoma\xe7\xf5es.
+\u221a PipeDrive|Bitrix|Promob|SistemasdeGest\xe3oERP|Siscompras|Omie
+EXPERI\xcaNCI
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (3176 chars): Texto extra\xc3\xaddo do PDF (3176 chars): DENIS PULQUERIO ALVES PISANI
+S\xe3oPaulo\u2013SP|Casado|Telefone:(11)95236-9299|CNHA/D
+E-mail:denispisani92@gmail.com
+OBJETIVOPROFISSIONAL:Comprador|AnalistadeCompras|Suprimentos|Planejamento
+deMateriais
+Profissionalcomtrajet\xf3rias\xf3lidaemcomprasoperacionais,controledeestoque,
+log\xedsticaesupervis\xe3odeequipes,comforteatua\xe7\xe3oemorganiza\xe7\xe3odeprocessos,an\xe1lise
+decustos,negocia\xe7\xe3ocomfornecedoreseestrutura\xe7\xe3oderotinasadministrativase
+operacionais.Perfilanal\xedtico,orientadoaresultadosemelhoriacont\xednua.
+FORMA\xc7\xc3O
+SuperiorGest\xe3oEmpresarial\u2014FatecTatuap\xe9(Cursando)
+COMPET\xcaNCIAST\xc9CNICAS
+\u221a CompraseSuprimentos
+\u221a Negocia\xe7\xe3ocomFornecedores
+\u221a MapasComparativoseCota\xe7\xf5es
+\u221a ControledeEstoqueeInvent\xe1rios
+\u221a PlanejamentodeMateriais
+\u221a An\xe1lisedeCustoseOr\xe7amentos
+\u221a Follow-updePedidos
+\u221a Log\xedsticaIntegrada
+\u221a Estrutura\xe7\xe3odeProcessos
+\u221a Lideran\xe7aOperacional
+INFORM\xc1TICAESISTEMAS
+\u221a PacoteOffice
+\u221a ExcelIntermedi\xe1rio:PROCV,PROCH,TabelasDin\xe2micas,MacroseAutoma\xe7\xf5es.
+\u221a PipeDrive|Bitrix|Promob|SistemasdeGest\xe3oERP|Siscompras|Omie
+EXPERI\xcaNCI
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 200 OK
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (3423 chars): Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+Dados Pessoais
+Nome civil
+ANA PAULA NASCIMENTO PISANI
+CPF Data de nascimento
+390.558.008-05 25/03/1992
+Contratos de trabalho
+04/01/2021 - 30/09/2023
+Data da projeção do aviso prévio indenizado
+06/10/2023
+Empregador
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ RAIZ: 00.020.640
+Estabelecimento
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ: 00.020.640/0001-63
+RUA ITAQUERI 213 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+SUPERVISORA DE VENDAS 5201-10
+Função CBO Função
+SUPERVISOR DE VENDAS COMERCIAL 5201-10
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 6.789,61 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+ANOTAÇÕES
+30/09/2023 - Rescisão Contratual
+01/11/2022 - Férias 01/11/
+Texto extraÃ­do do PDF (3176 chars): Texto extra\xc3\xaddo do PDF (3176 chars): DENIS PULQUERIO ALVES PISANI
+S\xe3oPaulo\u2013SP|Casado|Telefone:(11)95236-9299|CNHA/D
+E-mail:denispisani92@gmail.com
+OBJETIVOPROFISSIONAL:Comprador|AnalistadeCompras|Suprimentos|Planejamento
+deMateriais
+Profissionalcomtrajet\xf3rias\xf3lidaemcomprasoperacionais,controledeestoque,
+log\xedsticaesupervis\xe3odeequipes,comforteatua\xe7\xe3oemorganiza\xe7\xe3odeprocessos,an\xe1lise
+decustos,negocia\xe7\xe3ocomfornecedoreseestrutura\xe7\xe3oderotinasadministrativase
+operacionais.Perfilanal\xedtico,orientadoaresultadosemelhoriacont\xednua.
+FORMA\xc7\xc3O
+SuperiorGest\xe3oEmpresarial\u2014FatecTatuap\xe9(Cursando)
+COMPET\xcaNCIAST\xc9CNICAS
+\u221a CompraseSuprimentos
+\u221a Negocia\xe7\xe3ocomFornecedores
+\u221a MapasComparativoseCota\xe7\xf5es
+\u221a ControledeEstoqueeInvent\xe1rios
+\u221a PlanejamentodeMateriais
+\u221a An\xe1lisedeCustoseOr\xe7amentos
+\u221a Follow-updePedidos
+\u221a Log\xedsticaIntegrada
+\u221a Estrutura\xe7\xe3odeProcessos
+\u221a Lideran\xe7aOperacional
+INFORM\xc1TICAESISTEMAS
+\u221a PacoteOffice
+\u221a ExcelIntermedi\xe1rio:PROCV,PROCH,TabelasDin\xe2micas,MacroseAutoma\xe7\xf5es.
+\u221a PipeDrive|Bitrix|Promob|SistemasdeGest\xe3oERP|Siscompras|Omie
+EXPERI\xcaNCI
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 200 OK
+
+-----
+
+WeasyPrint could not import some external libraries. Please carefully follow the installation steps before reporting an issue:
+https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#installation
+https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#troubleshooting 
+
+-----
+
+WeasyPrint indisponivel, usando fallback ReportLab: cannot load library 'gobject-2.0-0': error 0x7e.  Additionally, ctypes.util.find_library() did not manage to locate a library called 'gobject-2.0-0'
+PDF fallback gerado com sucesso: C:\Users\apnan\OneDrive\Desktop\Geração IA\curriculo_ia\backend\gerados\ana_paula_pisani_1772461694969.pdf
+INFO:     201.93.84.194:0 - "POST /gerar_pdf HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "GET /style.css HTTP/1.1" 304 Not Modified
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (3423 chars): Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+Dados Pessoais
+Nome civil
+ANA PAULA NASCIMENTO PISANI
+CPF Data de nascimento
+390.558.008-05 25/03/1992
+Contratos de trabalho
+04/01/2021 - 30/09/2023
+Data da projeção do aviso prévio indenizado
+06/10/2023
+Empregador
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ RAIZ: 00.020.640
+Estabelecimento
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ: 00.020.640/0001-63
+RUA ITAQUERI 213 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+SUPERVISORA DE VENDAS 5201-10
+Função CBO Função
+SUPERVISOR DE VENDAS COMERCIAL 5201-10
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 6.789,61 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+ANOTAÇÕES
+30/09/2023 - Rescisão Contratual
+01/11/2022 - Férias 01/11/
+Texto extraÃ­do do PDF (3176 chars): Texto extra\xc3\xaddo do PDF (3176 chars): DENIS PULQUERIO ALVES PISANI
+S\xe3oPaulo\u2013SP|Casado|Telefone:(11)95236-9299|CNHA/D
+E-mail:denispisani92@gmail.com
+OBJETIVOPROFISSIONAL:Comprador|AnalistadeCompras|Suprimentos|Planejamento
+deMateriais
+Profissionalcomtrajet\xf3rias\xf3lidaemcomprasoperacionais,controledeestoque,
+log\xedsticaesupervis\xe3odeequipes,comforteatua\xe7\xe3oemorganiza\xe7\xe3odeprocessos,an\xe1lise
+decustos,negocia\xe7\xe3ocomfornecedoreseestrutura\xe7\xe3oderotinasadministrativase
+operacionais.Perfilanal\xedtico,orientadoaresultadosemelhoriacont\xednua.
+FORMA\xc7\xc3O
+SuperiorGest\xe3oEmpresarial\u2014FatecTatuap\xe9(Cursando)
+COMPET\xcaNCIAST\xc9CNICAS
+\u221a CompraseSuprimentos
+\u221a Negocia\xe7\xe3ocomFornecedores
+\u221a MapasComparativoseCota\xe7\xf5es
+\u221a ControledeEstoqueeInvent\xe1rios
+\u221a PlanejamentodeMateriais
+\u221a An\xe1lisedeCustoseOr\xe7amentos
+\u221a Follow-updePedidos
+\u221a Log\xedsticaIntegrada
+\u221a Estrutura\xe7\xe3odeProcessos
+\u221a Lideran\xe7aOperacional
+INFORM\xc1TICAESISTEMAS
+\u221a PacoteOffice
+\u221a ExcelIntermedi\xe1rio:PROCV,PROCH,TabelasDin\xe2micas,MacroseAutoma\xe7\xf5es.
+\u221a PipeDrive|Bitrix|Promob|SistemasdeGest\xe3oERP|Siscompras|Omie
+EXPERI\xcaNCI
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 200 OK
+
+-----
+
+WeasyPrint could not import some external libraries. Please carefully follow the installation steps before reporting an issue:
+https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#installation
+https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#troubleshooting 
+
+-----
+
+WeasyPrint indisponivel, usando fallback ReportLab: cannot load library 'gobject-2.0-0': error 0x7e.  Additionally, ctypes.util.find_library() did not manage to locate a library called 'gobject-2.0-0'
+PDF fallback gerado com sucesso: C:\Users\apnan\OneDrive\Desktop\Geração IA\curriculo_ia\backend\gerados\ana_paula_pisani_1772461855986.pdf
+INFO:     201.93.84.194:0 - "POST /gerar_pdf HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "GET /style.css HTTP/1.1" 304 Not Modified
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (3423 chars): Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+Dados Pessoais
+Nome civil
+ANA PAULA NASCIMENTO PISANI
+CPF Data de nascimento
+390.558.008-05 25/03/1992
+Contratos de trabalho
+04/01/2021 - 30/09/2023
+Data da projeção do aviso prévio indenizado
+06/10/2023
+Empregador
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ RAIZ: 00.020.640
+Estabelecimento
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ: 00.020.640/0001-63
+RUA ITAQUERI 213 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+SUPERVISORA DE VENDAS 5201-10
+Função CBO Função
+SUPERVISOR DE VENDAS COMERCIAL 5201-10
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 6.789,61 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+ANOTAÇÕES
+30/09/2023 - Rescisão Contratual
+01/11/2022 - Férias 01/11/
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (6828 chars): Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+Dados Pessoais
+Nome civil
+DENIS PULQUERIO ALVES PISANI
+CPF Data de nascimento
+042.291.481-94 17/08/1992
+Contratos de trabalho
+12/06/2024 - 28/02/2025
+Empregador
+P.G. MOVEIS LTDA
+CNPJ RAIZ: 40.457.312
+Estabelecimento
+P.G. MOVEIS LTDA
+CNPJ: 40.457.312/0001-43
+RUA PIO XI 774 5060000 ALTO DA LAPA SAO PAULO SP
+Cargo CBO Cargo
+Supervisor em logistica 4102-40
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 2.000,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+28/02/2025 - Rescisão Contratual
+19/12/2024 - Férias 19/12/2024 a 04/01/2025
+01/11/2024 - Salário definido para R$ 2.000,00 Por mês
+01/11/2024 - Tipo de contrato definido para Prazo indeterminado
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 23/03/2020
+ANOTAÇÕES
+Texto extraÃ­do do PDF (3423 chars): Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+Dados Pessoais
+Nome civil
+ANA PAULA NASCIMENTO PISANI
+CPF Data de nascimento
+390.558.008-05 25/03/1992
+Contratos de trabalho
+04/01/2021 - 30/09/2023
+Data da projeção do aviso prévio indenizado
+06/10/2023
+Empregador
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ RAIZ: 00.020.640
+Estabelecimento
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ: 00.020.640/0001-63
+RUA ITAQUERI 213 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+SUPERVISORA DE VENDAS 5201-10
+Função CBO Função
+SUPERVISOR DE VENDAS COMERCIAL 5201-10
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 6.789,61 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+ANOTAÇÕES
+30/09/2023 - Rescisão Contratual
+01/11/2022 - Férias 01/11/
+Texto extraÃ­do do PDF (3423 chars): Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+Dados Pessoais
+Nome civil
+ANA PAULA NASCIMENTO PISANI
+CPF Data de nascimento
+390.558.008-05 25/03/1992
+Contratos de trabalho
+04/01/2021 - 30/09/2023
+Data da projeção do aviso prévio indenizado
+06/10/2023
+Empregador
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ RAIZ: 00.020.640
+Estabelecimento
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ: 00.020.640/0001-63
+RUA ITAQUERI 213 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+SUPERVISORA DE VENDAS 5201-10
+Função CBO Função
+SUPERVISOR DE VENDAS COMERCIAL 5201-10
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 6.789,61 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+ANOTAÇÕES
+30/09/2023 - Rescisão Contratual
+01/11/2022 - Férias 01/11/
+Texto extraÃ­do do PDF (3423 chars): Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+Dados Pessoais
+Nome civil
+ANA PAULA NASCIMENTO PISANI
+CPF Data de nascimento
+390.558.008-05 25/03/1992
+Contratos de trabalho
+04/01/2021 - 30/09/2023
+Data da projeção do aviso prévio indenizado
+06/10/2023
+Empregador
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ RAIZ: 00.020.640
+Estabelecimento
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ: 00.020.640/0001-63
+RUA ITAQUERI 213 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+SUPERVISORA DE VENDAS 5201-10
+Função CBO Função
+SUPERVISOR DE VENDAS COMERCIAL 5201-10
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 6.789,61 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+ANOTAÇÕES
+30/09/2023 - Rescisão Contratual
+01/11/2022 - Férias 01/11/
+Texto extraÃ­do do PDF (3423 chars): Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+Dados Pessoais
+Nome civil
+ANA PAULA NASCIMENTO PISANI
+CPF Data de nascimento
+390.558.008-05 25/03/1992
+Contratos de trabalho
+04/01/2021 - 30/09/2023
+Data da projeção do aviso prévio indenizado
+06/10/2023
+Empregador
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ RAIZ: 00.020.640
+Estabelecimento
+ADESPOINT COMERCIO DE PAPEIS LTDA
+CNPJ: 00.020.640/0001-63
+RUA ITAQUERI 213 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+SUPERVISORA DE VENDAS 5201-10
+Função CBO Função
+SUPERVISOR DE VENDAS COMERCIAL 5201-10
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 6.789,61 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 27/08/2025
+ANOTAÇÕES
+30/09/2023 - Rescisão Contratual
+01/11/2022 - Férias 01/11/
+Texto extraÃ­do do PDF (3176 chars): Texto extra\xc3\xaddo do PDF (3176 chars): DENIS PULQUERIO ALVES PISANI
+S\xe3oPaulo\u2013SP|Casado|Telefone:(11)95236-9299|CNHA/D
+E-mail:denispisani92@gmail.com
+OBJETIVOPROFISSIONAL:Comprador|AnalistadeCompras|Suprimentos|Planejamento
+deMateriais
+Profissionalcomtrajet\xf3rias\xf3lidaemcomprasoperacionais,controledeestoque,
+log\xedsticaesupervis\xe3odeequipes,comforteatua\xe7\xe3oemorganiza\xe7\xe3odeprocessos,an\xe1lise
+decustos,negocia\xe7\xe3ocomfornecedoreseestrutura\xe7\xe3oderotinasadministrativase
+operacionais.Perfilanal\xedtico,orientadoaresultadosemelhoriacont\xednua.
+FORMA\xc7\xc3O
+SuperiorGest\xe3oEmpresarial\u2014FatecTatuap\xe9(Cursando)
+COMPET\xcaNCIAST\xc9CNICAS
+\u221a CompraseSuprimentos
+\u221a Negocia\xe7\xe3ocomFornecedores
+\u221a MapasComparativoseCota\xe7\xf5es
+\u221a ControledeEstoqueeInvent\xe1rios
+\u221a PlanejamentodeMateriais
+\u221a An\xe1lisedeCustoseOr\xe7amentos
+\u221a Follow-updePedidos
+\u221a Log\xedsticaIntegrada
+\u221a Estrutura\xe7\xe3odeProcessos
+\u221a Lideran\xe7aOperacional
+INFORM\xc1TICAESISTEMAS
+\u221a PacoteOffice
+\u221a ExcelIntermedi\xe1rio:PROCV,PROCH,TabelasDin\xe2micas,MacroseAutoma\xe7\xf5es.
+\u221a PipeDrive|Bitrix|Promob|SistemasdeGest\xe3oERP|Siscompras|Omie
+EXPERI\xcaNCI
+Texto extraÃ­do do PDF (3176 chars): Texto extra\xc3\xaddo do PDF (3176 chars): DENIS PULQUERIO ALVES PISANI
+S\xe3oPaulo\u2013SP|Casado|Telefone:(11)95236-9299|CNHA/D
+E-mail:denispisani92@gmail.com
+OBJETIVOPROFISSIONAL:Comprador|AnalistadeCompras|Suprimentos|Planejamento
+deMateriais
+Profissionalcomtrajet\xf3rias\xf3lidaemcomprasoperacionais,controledeestoque,
+log\xedsticaesupervis\xe3odeequipes,comforteatua\xe7\xe3oemorganiza\xe7\xe3odeprocessos,an\xe1lise
+decustos,negocia\xe7\xe3ocomfornecedoreseestrutura\xe7\xe3oderotinasadministrativase
+operacionais.Perfilanal\xedtico,orientadoaresultadosemelhoriacont\xednua.
+FORMA\xc7\xc3O
+SuperiorGest\xe3oEmpresarial\u2014FatecTatuap\xe9(Cursando)
+COMPET\xcaNCIAST\xc9CNICAS
+\u221a CompraseSuprimentos
+\u221a Negocia\xe7\xe3ocomFornecedores
+\u221a MapasComparativoseCota\xe7\xf5es
+\u221a ControledeEstoqueeInvent\xe1rios
+\u221a PlanejamentodeMateriais
+\u221a An\xe1lisedeCustoseOr\xe7amentos
+\u221a Follow-updePedidos
+\u221a Log\xedsticaIntegrada
+\u221a Estrutura\xe7\xe3odeProcessos
+\u221a Lideran\xe7aOperacional
+INFORM\xc1TICAESISTEMAS
+\u221a PacoteOffice
+\u221a ExcelIntermedi\xe1rio:PROCV,PROCH,TabelasDin\xe2micas,MacroseAutoma\xe7\xf5es.
+\u221a PipeDrive|Bitrix|Promob|SistemasdeGest\xe3oERP|Siscompras|Omie
+EXPERI\xcaNCI
+Texto extraÃ­do do PDF (3176 chars): Texto extra\xc3\xaddo do PDF (3176 chars): DENIS PULQUERIO ALVES PISANI
+S\xe3oPaulo\u2013SP|Casado|Telefone:(11)95236-9299|CNHA/D
+E-mail:denispisani92@gmail.com
+OBJETIVOPROFISSIONAL:Comprador|AnalistadeCompras|Suprimentos|Planejamento
+deMateriais
+Profissionalcomtrajet\xf3rias\xf3lidaemcomprasoperacionais,controledeestoque,
+log\xedsticaesupervis\xe3odeequipes,comforteatua\xe7\xe3oemorganiza\xe7\xe3odeprocessos,an\xe1lise
+decustos,negocia\xe7\xe3ocomfornecedoreseestrutura\xe7\xe3oderotinasadministrativase
+operacionais.Perfilanal\xedtico,orientadoaresultadosemelhoriacont\xednua.
+FORMA\xc7\xc3O
+SuperiorGest\xe3oEmpresarial\u2014FatecTatuap\xe9(Cursando)
+COMPET\xcaNCIAST\xc9CNICAS
+\u221a CompraseSuprimentos
+\u221a Negocia\xe7\xe3ocomFornecedores
+\u221a MapasComparativoseCota\xe7\xf5es
+\u221a ControledeEstoqueeInvent\xe1rios
+\u221a PlanejamentodeMateriais
+\u221a An\xe1lisedeCustoseOr\xe7amentos
+\u221a Follow-updePedidos
+\u221a Log\xedsticaIntegrada
+\u221a Estrutura\xe7\xe3odeProcessos
+\u221a Lideran\xe7aOperacional
+INFORM\xc1TICAESISTEMAS
+\u221a PacoteOffice
+\u221a ExcelIntermedi\xe1rio:PROCV,PROCH,TabelasDin\xe2micas,MacroseAutoma\xe7\xf5es.
+\u221a PipeDrive|Bitrix|Promob|SistemasdeGest\xe3oERP|Siscompras|Omie
+EXPERI\xcaNCI
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (3176 chars): Texto extra\xc3\xaddo do PDF (3176 chars): DENIS PULQUERIO ALVES PISANI
+S\xe3oPaulo\u2013SP|Casado|Telefone:(11)95236-9299|CNHA/D
+E-mail:denispisani92@gmail.com
+OBJETIVOPROFISSIONAL:Comprador|AnalistadeCompras|Suprimentos|Planejamento
+deMateriais
+Profissionalcomtrajet\xf3rias\xf3lidaemcomprasoperacionais,controledeestoque,
+log\xedsticaesupervis\xe3odeequipes,comforteatua\xe7\xe3oemorganiza\xe7\xe3odeprocessos,an\xe1lise
+decustos,negocia\xe7\xe3ocomfornecedoreseestrutura\xe7\xe3oderotinasadministrativase
+operacionais.Perfilanal\xedtico,orientadoaresultadosemelhoriacont\xednua.
+FORMA\xc7\xc3O
+SuperiorGest\xe3oEmpresarial\u2014FatecTatuap\xe9(Cursando)
+COMPET\xcaNCIAST\xc9CNICAS
+\u221a CompraseSuprimentos
+\u221a Negocia\xe7\xe3ocomFornecedores
+\u221a MapasComparativoseCota\xe7\xf5es
+\u221a ControledeEstoqueeInvent\xe1rios
+\u221a PlanejamentodeMateriais
+\u221a An\xe1lisedeCustoseOr\xe7amentos
+\u221a Follow-updePedidos
+\u221a Log\xedsticaIntegrada
+\u221a Estrutura\xe7\xe3odeProcessos
+\u221a Lideran\xe7aOperacional
+INFORM\xc1TICAESISTEMAS
+\u221a PacoteOffice
+\u221a ExcelIntermedi\xe1rio:PROCV,PROCH,TabelasDin\xe2micas,MacroseAutoma\xe7\xf5es.
+\u221a PipeDrive|Bitrix|Promob|SistemasdeGest\xe3oERP|Siscompras|Omie
+EXPERI\xcaNCI
+Texto extraÃ­do do PDF (3176 chars): Texto extra\xc3\xaddo do PDF (3176 chars): DENIS PULQUERIO ALVES PISANI
+S\xe3oPaulo\u2013SP|Casado|Telefone:(11)95236-9299|CNHA/D
+E-mail:denispisani92@gmail.com
+OBJETIVOPROFISSIONAL:Comprador|AnalistadeCompras|Suprimentos|Planejamento
+deMateriais
+Profissionalcomtrajet\xf3rias\xf3lidaemcomprasoperacionais,controledeestoque,
+log\xedsticaesupervis\xe3odeequipes,comforteatua\xe7\xe3oemorganiza\xe7\xe3odeprocessos,an\xe1lise
+decustos,negocia\xe7\xe3ocomfornecedoreseestrutura\xe7\xe3oderotinasadministrativase
+operacionais.Perfilanal\xedtico,orientadoaresultadosemelhoriacont\xednua.
+FORMA\xc7\xc3O
+SuperiorGest\xe3oEmpresarial\u2014FatecTatuap\xe9(Cursando)
+COMPET\xcaNCIAST\xc9CNICAS
+\u221a CompraseSuprimentos
+\u221a Negocia\xe7\xe3ocomFornecedores
+\u221a MapasComparativoseCota\xe7\xf5es
+\u221a ControledeEstoqueeInvent\xe1rios
+\u221a PlanejamentodeMateriais
+\u221a An\xe1lisedeCustoseOr\xe7amentos
+\u221a Follow-updePedidos
+\u221a Log\xedsticaIntegrada
+\u221a Estrutura\xe7\xe3odeProcessos
+\u221a Lideran\xe7aOperacional
+INFORM\xc1TICAESISTEMAS
+\u221a PacoteOffice
+\u221a ExcelIntermedi\xe1rio:PROCV,PROCH,TabelasDin\xe2micas,MacroseAutoma\xe7\xf5es.
+\u221a PipeDrive|Bitrix|Promob|SistemasdeGest\xe3oERP|Siscompras|Omie
+EXPERI\xcaNCI
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+Texto extraÃ­do do PDF (6053 chars): Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+Dados Pessoais
+Nome civil
+MARCELO HENRIQUE DO NASCIMENTO
+CPF Data de nascimento
+355.318.128-17 24/12/1997
+Contratos de trabalho
+01/07/2025 - Aberto
+Empregador
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ RAIZ: 20.652.842
+Estabelecimento
+F.DOMENEGHETTI COMERCIO DE PAPEIS
+CNPJ: 20.652.842/0001-35
+RUA ITAQUERI 201 3178000 ALTO DA MOOCA SAO PAULO SP
+Cargo CBO Cargo
+VENDEDOR PLENO 5211-05
+Função CBO Função
+Vendedor em comercio atacadista 5211-05
+Tipo de contrato
+Prazo indeterminado
+Salário contratual
+R$ 4.218,00 por mês
+Relação de trabalho
+Empregado
+Tipo de admissão
+Admissão
+Fonte da informação
+ESOCIAL
+ANOTAÇÕES
+01/10/2025 - Salário definido para R$ 4.218,00 Por mês , com efeito a partir de
+01/10/2025
+Página 1
+Documento assinado digitalmente pela Dataprev em 02/02/2026.
+Este documento somente é válido acompanhado de um documento de identificação oficial.
+Carteira de Trabalho Digital
+Data de emissão: 31/03/2025
+ANOTAÇÕES
+01/10/2025 - Tipo de
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 200 OK
+INFO:     201.93.84.194:0 - "POST /preview_modelo HTTP/1.1" 200 OK
+INFO:     179.208.65.248:0 - "GET /health HTTP/1.1" 200 OK
+INFO:     179.208.65.248:0 - "GET /modelos HTTP/1.1" 200 OK
+INFO:     179.208.65.248:0 - "GET / HTTP/1.1" 200 OK
+INFO:     179.208.65.248:0 - "GET /health HTTP/1.1" 200 OK
+INFO:     179.208.65.248:0 - "GET / HTTP/1.1" 200 OK
+INFO:     179.208.65.248:0 - "GET /modelos HTTP/1.1" 200 OK
+INFO:     179.208.65.248:0 - "GET /health HTTP/1.1" 200 OK
+INFO:     179.208.65.248:0 - "GET /modelos HTTP/1.1" 200 OK
+
+-----
+
+WeasyPrint could not import some external libraries. Please carefully follow the installation steps before reporting an issue:
+https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#installation
+https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#troubleshooting 
+
+-----
+
+WeasyPrint indisponivel, usando fallback ReportLab: cannot load library 'gobject-2.0-0': error 0x7e.  Additionally, ctypes.util.find_library() did not manage to locate a library called 'gobject-2.0-0'
+PDF fallback gerado com sucesso: C:\Users\apnan\OneDrive\Desktop\Geração IA\curriculo_ia\backend\gerados\ANA_PAULA_PISANI_1772461990626.pdf
+INFO:     179.208.65.248:0 - "POST /gerar_pdf HTTP/1.1" 200 OK
+
+-----
+
+WeasyPrint could not import some external libraries. Please carefully follow the installation steps before reporting an issue:
+https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#installation
+https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#troubleshooting 
+
+-----
+
+WeasyPrint indisponivel, usando fallback ReportLab: cannot load library 'gobject-2.0-0': error 0x7e.  Additionally, ctypes.util.find_library() did not manage to locate a library called 'gobject-2.0-0'
+PDF fallback gerado com sucesso: C:\Users\apnan\OneDrive\Desktop\Geração IA\curriculo_ia\backend\gerados\ANA_PAULA_PISANI_1772462005922.pdf
+INFO:     179.208.65.248:0 - "POST /gerar_pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54371 - "GET /health HTTP/1.1" 200 OK
